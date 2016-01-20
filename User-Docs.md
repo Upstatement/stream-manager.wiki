@@ -1,7 +1,3 @@
-### So what's it for?
-
-Managing streams!  Most themes include a homepage or blog page with a feed of featured posts.  Typically these streams of posts are either populated automatically in reverse chronological order, or edited manually via an admin tool.  Editors have to choose between having no control at all over what is showing up in the feed, or having to select every post by hand and continually make adjustments.  Stream Manager combines the best of both worlds.  By default, streams are populated automatically with new posts.  However, admins can still curate streams by adding, removing, or pinning posts.
-
 ### Adding posts to a stream
 
 To add a post to the stream, start typing the title of the post in the 'Add Post' box.  When the post you want to add appears, click it.  The post should automatically be added to the top of the stream.
